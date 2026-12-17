@@ -21,7 +21,7 @@ This repository is intended for:
 - `Leetcode_Easy/` contains solutions to easy difficulty problems such as array manipulation, two pointers, string processing, and math.
 - `Leetcode_Medium/` contains medium difficulty problems for deeper algorithm practice.
 
-## Usage
+## Usage:
 
 To compile and run a solution using `g++`:
 
