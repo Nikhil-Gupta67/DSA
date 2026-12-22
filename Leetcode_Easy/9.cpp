@@ -16,7 +16,7 @@ public:
             temp /= 10;
         }
 
-        return rev == x;
+        return rev == x
     }
 };
 int main()
