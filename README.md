@@ -9,7 +9,7 @@ This repository contains C++ solutions for selected LeetCode problems, organized
 
 ## Purposes:
 
-This repository is intended for:
+This repository is intended for
 
 - practicing C++ syntax and language features
 - improving algorithm and data structure skills
