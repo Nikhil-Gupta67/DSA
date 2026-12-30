@@ -23,7 +23,7 @@ This repository is intended for
 
 ## Usage
 
-To compile and run a solution using `g++`:
+To compile and run a solution using `g++`
 
 ```bash
 cd d:\(cpp)\DSSA
